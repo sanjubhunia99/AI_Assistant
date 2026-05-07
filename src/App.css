@@ -1,0 +1,171 @@
+.main {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  gap: 15px;
+  background: #0a0a0a;
+}
+
+#sriparna {
+  height: 50%;
+  max-height: 300px;
+  width: auto;
+  object-fit: contain;
+}
+
+
+.span {
+  background: linear-gradient(to right, rgb(34, 221, 231), rgb(237, 4, 125));
+  font-size: 2vmax;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+button {
+  width: 200px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 18px;
+  border-radius: 25px;
+  border: none;
+  background-color: rgb(79, 224, 234);
+  box-shadow: 0 0 25px rgb(79, 224, 234);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgb(79, 224, 234);
+}
+
+#speaking {
+  width: 120px;
+  
+}
+
+p {
+  font-size: 1.2rem;
+  color: #ffffff;
+  text-align: center;
+  padding: 0 20px;
+  max-width: 600px;
+}
+
+
+.response {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+#aigif {
+  width: 200px;
+  height: auto;
+  
+}
+
+@media (max-width: 600px) {
+  #sriparna {
+    height: 40%;
+  }
+
+  .span {
+    font-size: 18px;
+  }
+
+  button {
+    width: 160px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  #aigif {
+    width: 150px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+.response-text {
+  font-size: 18px;
+  color: white;
+  margin-top: 15px;
+  text-align: center;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.wave {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 15px 0;
+}
+
+.wave span {
+  width: 5px;
+  height: 20px;
+  background: #00f7ff;
+  border-radius: 10px;
+  animation: waveAnim 1s infinite ease-in-out;
+}
+
+.wave span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.wave span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.wave span:nth-child(4) {
+  animation-delay: 0.6s;
+}
+
+.wave span:nth-child(5) {
+  animation-delay: 0.8s;
+}
+
+@keyframes waveAnim {
+
+  0%,
+  100% {
+    transform: scaleY(0.5);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scaleY(1.8);
+    opacity: 1;
+  }
+}
+.stop-btn {
+  margin-top: 12px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: red;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.stop-btn:hover {
+  background: darkred;
+}
